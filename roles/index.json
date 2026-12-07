@@ -1,6 +1,6 @@
 {
  "version": 1,
- "published_at": "2026-12-06T13:59:53Z",
+ "published_at": "2026-12-07T16:26:06Z",
  "files": {
   "draft_roles/MBC.roles.json": {
    "sha256": "c23eff2e6e362756c5747b263bedcda2c53bab1444da528444fed395f852ef8d",
@@ -8,8 +8,8 @@
    "url": "https://raw.githubusercontent.com/RaizQQW/buden-helper-data/main/roles/MBC.roles.json"
   },
   "draft_roles/TRK.roles.json": {
-   "sha256": "b8e96420c80af2910ff11676619314b11a3bb5a0fd6d342c3d957cffbfea1d5b",
-   "size": 19923,
+   "sha256": "e61c4c788ed58b4448b218303f8a94b556a32bf11e2a6880a71530d3555cb929",
+   "size": 24291,
    "url": "https://raw.githubusercontent.com/RaizQQW/buden-helper-data/main/roles/TRK.roles.json"
   }
  }
