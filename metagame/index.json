@@ -2,41 +2,41 @@
  "version": 1,
  "formats": {
   "standard": {
-   "built_at": "2026-12-16T00:34:39Z",
-   "lists": 1105,
+   "built_at": "2026-12-17T11:07:05Z",
+   "lists": 1083,
    "archetypes": 96
   },
   "pioneer": {
-   "built_at": "2026-12-16T00:34:39Z",
-   "lists": 250,
+   "built_at": "2026-12-17T11:07:05Z",
+   "lists": 249,
    "archetypes": 59
   },
   "historic": {
-   "built_at": "2026-12-16T00:34:39Z",
+   "built_at": "2026-12-17T11:07:05Z",
    "lists": 16,
    "archetypes": 16
   },
   "timeless": {
-   "built_at": "2026-12-16T00:34:39Z",
+   "built_at": "2026-12-17T11:07:05Z",
    "lists": 21,
    "archetypes": 21
   }
  },
  "files": {
   "metagame/standard.json": {
-   "sha256": "c78515f632f329f388aed731a064a1577838ae9fe7bb7378607dfdd4d5eba8fd",
-   "size": 387533
+   "sha256": "75a8a775f5e405a6777a9ac07bbb538aed01085ac9b849701ff96210c03e5b92",
+   "size": 380501
   },
   "metagame/pioneer.json": {
-   "sha256": "cd69ba37a89b762bf984445a50c993d23a3b51376fa530bd793baf544d7b0de4",
-   "size": 109889
+   "sha256": "8463724adb4a436e7509e491d0183ad659517e61fa94359520ec31c01f86acff",
+   "size": 109467
   },
   "metagame/historic.json": {
-   "sha256": "d0b796894539fbeec3a47a2f29522e2181a4b2e84643ceaf65c707468fdeef63",
+   "sha256": "ad58e059cd314be5b32e255b64b017f2285bd41def9e75099e77794aeed095cf",
    "size": 13306
   },
   "metagame/timeless.json": {
-   "sha256": "e9a10fe443290cc4a209a077f921c1361c60e9498ffe76077cd6ebb9ff122272",
+   "sha256": "9278ef1090bb403a1549acc5f3d75f9aff2f03cfdd222cfac3b7e92c9f1d2789",
    "size": 14638
   }
  }
